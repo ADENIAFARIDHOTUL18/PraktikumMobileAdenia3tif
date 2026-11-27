@@ -9,6 +9,7 @@ import androidx.fragment.app.Fragment
 import com.example.tif_adenia.Home.HomeFragment
 import com.example.tif_adenia.Message.MessageFragment
 import com.example.tif_adenia.More.MoreFragment
+import com.example.tif_adenia.Note.NoteFragment
 import com.example.tif_adenia.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -40,6 +41,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.message -> {
                     replaceFragment(MessageFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 R.id.more -> {
