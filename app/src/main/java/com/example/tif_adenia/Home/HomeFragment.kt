@@ -21,6 +21,7 @@ import com.example.tif_adenia.Home.pertemuan4.FourthActivity
 import com.example.tif_adenia.Home.pertemuan5.FifthActivity
 import com.example.tif_adenia.Home.pertemuan7.SeventhActivity
 import com.example.tif_adenia.Home.pertemuan_10.TenthActivity
+import com.example.tif_adenia.Home.pertemuan13.ThirteenthActivity
 import com.example.tif_adenia.Home.photo.PhotoAdapter
 import com.example.tif_adenia.data.api.CatFactApiClient
 import com.example.tif_adenia.data.api.PhotoApiClient
@@ -90,6 +91,9 @@ class HomeFragment : Fragment() {
 
         binding.btnPertemuan11.setOnClickListener {
             startActivity(Intent(requireContext(), ElevenActivity::class.java))
+        }
+        binding.btnPertemuan13.setOnClickListener {
+            startActivity(Intent(requireContext(), ThirteenthActivity::class.java))
         }
 
         binding.btnLogout.setOnClickListener {
